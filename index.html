@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Currículo de Hércules</title>
+  <meta name="description" content="Página de currículo acadêmico e profissional de Hércules, incluindo habilidades, notas, formulário e contato.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Hércules Silva</h1>
+    </header>
+
+    <section>
+      <h2>Habilidades Técnicas</h2>
+      <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>Python</li>
+        <li>Banco de Dados</li>
+        <li>JavaScript</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Histórico de Notas</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Notas das Disciplinas</caption>
+          <thead>
+            <tr>
+              <th scope="col">Disciplina</th>
+              <th scope="col">Carga Horária</th>
+              <th scope="col">Nota Final</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Algoritmos</td>
+              <td>60h</td>
+              <td>9.0</td>
+            </tr>
+            <tr>
+              <td>Banco de Dados</td>
+              <td>60h</td>
+              <td>8.5</td>
+            </tr>
+            <tr>
+              <td>Desenvolvimento Web</td>
+              <td>80h</td>
+              <td>9.5</td>
+            </tr>
+            <tr>
+              <td>Estruturas de Dados</td>
+              <td>60h</td>
+              <td>8.0</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2"><strong>Média Geral</strong></td>
+              <td>8.75</td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Formulário de Contato</h2>
+      <form>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="curso">Curso:</label>
+        <select id="curso" name="curso" required>
+          <option value="">Selecione...</option>
+          <option value="ads">Análise e Desenvolvimento de Sistemas</option>
+          <option value="si">Sistemas de Informação</option>
+          <option value="cc">Ciência da Computação</option>
+        </select>
+
+        <label for="interesses">Interesses:</label>
+        <input type="text" id="interesses" name="interesses" placeholder="Ex: Web, Dados, IA">
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <address>
+      Hércules Silva<br>
+      <a href="mailto:hercules@email.com">hercules@email.com</a><br>
+      <a href="https://www.linkedin.com/in/hercules" target="_blank" rel="noopener">LinkedIn</a>
+    </address>
+  </footer>
+</body>
+</html>

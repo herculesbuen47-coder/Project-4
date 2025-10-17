@@ -1,0 +1,189 @@
+:root {
+  --color-bg: #f9f9f9;
+  --color-text: #222;
+  --color-primary: #2563eb;
+  --color-navbar: #1e293b;
+  --color-footer: #1e293b;
+  --color-card-bg: #fff;
+  --color-sidebar-bg: #2563eb;
+  --color-link: #fff;
+  --color-link-hover: #1e40af;
+  --color-border: #e5e7eb;
+  --color-focus: #2563eb;
+  --color-shadow: 0 2px 8px rgba(30,41,59,0.07);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+}
+
+main {
+  max-width: 800px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: var(--color-shadow);
+  padding: 2rem;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 2rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: var(--color-primary);
+}
+
+ul, ol, dl {
+  margin-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+  background: #f6f8fa;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+caption {
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: var(--color-primary);
+}
+
+th, td {
+  border: 1px solid var(--color-border);
+  padding: 0.7rem 1rem;
+  text-align: left;
+}
+
+th {
+  background: #e0e7ff;
+}
+
+tfoot td {
+  font-weight: bold;
+  background: #f1f5f9;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(30,41,59,0.04);
+  padding-bottom: 1rem;
+  position: relative;
+}
+
+.table-scroll-hint {
+  display: none;
+  font-size: 0.98rem;
+  color: var(--color-primary);
+  background: #e0e7ff;
+  padding: 0.3rem 0.8rem;
+  border-radius: 1rem;
+  margin-bottom: 0.5rem;
+  width: max-content;
+  position: absolute;
+  left: 1rem;
+  top: 0.5rem;
+  z-index: 2;
+}
+
+@media (max-width: 900px) {
+  main {
+    padding: 1rem;
+  }
+  .table-scroll-hint {
+    display: inline-block;
+    position: static;
+    margin-bottom: 0.5rem;
+  }
+  th, td {
+    padding: 0.5rem 0.5rem;
+    font-size: 0.95rem;
+  }
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: #f6f8fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(30,41,59,0.04);
+}
+
+label {
+  font-weight: 500;
+  color: var(--color-primary);
+}
+
+input, select, textarea {
+  padding: 0.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  font-size: 1rem;
+  background: #fff;
+  color: var(--color-text);
+}
+
+button[type="submit"] {
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 0.5rem;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover,
+button[type="submit"]:focus {
+  background: var(--color-link-hover);
+}
+
+footer {
+  text-align: center;
+  margin: 2rem 0 1rem 0;
+  color: #444;
+  font-size: 1rem;
+}
+
+address a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+address a:hover {
+  text-decoration: underline;
+}
